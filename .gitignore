@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+gurobi.lic
+
+# Raw data (large, re-downloadable; NOT committed per project convention)
+data/raw/
+data/interim/
+
+# OS
+Thumbs.db
+.DS_Store

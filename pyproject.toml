@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaxdist"
+version = "0.1.0"
+description = "Optimizing vaccine distribution: a two-stage MILP (Gurobi) that selects District Vaccine Stores by a capacitated p-median over real Census-2011 demand, then minimizes manufacturer->DVS transport + holding cost, with a Streamlit map."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = { text = "MIT" }
+authors = [{ name = "Shashi Shankar" }]
+
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17.0",
+    "requests>=2.32",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+    "openpyxl>=3.1",
+    "folium>=0.17",
+    "streamlit>=1.36",
+    "streamlit-folium>=0.20",
+    "gurobipy>=11.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
