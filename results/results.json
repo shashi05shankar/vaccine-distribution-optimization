@@ -1,0 +1,74 @@
+{
+  "generated_utc": "2026-08-16T09:56:39+00:00",
+  "state": "Madhya Pradesh",
+  "inputs": {
+    "n_demand_points": 342,
+    "n_candidate_dvs": 52,
+    "n_manufacturers": 7,
+    "num_dvs_selected": 12,
+    "total_children_0_6": 10809395,
+    "total_annual_doses": 118903345.0
+  },
+  "assumptions": {
+    "doses_per_child_per_year": 11.0,
+    "transport_rate_inr_per_dose_per_km": 0.02,
+    "holding_rate_inr_per_dose": 1.5,
+    "buffer_stock_fraction": 0.25,
+    "road_circuity_factor": 1.2,
+    "dvs_capacity_slack": 2.0,
+    "supply_to_demand_ratio": 1.4
+  },
+  "stage1_dvs_selection": {
+    "status": "OPTIMAL",
+    "mip_gap": 0.0,
+    "objective_dose_km": 8627668422.358322,
+    "opened_dvs": [
+      "Gwalior",
+      "Chhatarpur",
+      "Sagar",
+      "Rewa",
+      "Ratlam",
+      "Indore",
+      "Barwani",
+      "Bhopal",
+      "Jabalpur",
+      "Chhindwara",
+      "Guna",
+      "Khandwa"
+    ],
+    "opt_dose_weighted_km": 72.56035078204334,
+    "baseline_dose_weighted_km": 80.31913874670484,
+    "baseline_dvs": [
+      "Indore",
+      "Dhar",
+      "Sagar",
+      "Rewa",
+      "Satna",
+      "Morena",
+      "Bhopal",
+      "Khargone",
+      "Jabalpur",
+      "Shivpuri",
+      "Chhatarpur",
+      "Chhindwara"
+    ],
+    "distance_improvement_pct": 9.659949154994898
+  },
+  "stage2_flow": {
+    "status": "OPTIMAL",
+    "transport_cost_inr": 2026652231.4150321,
+    "holding_cost_inr": 44588754.375,
+    "total_cost_inr": 2071240985.7900321,
+    "greedy_baseline_transport_inr": 2204882310.260319,
+    "transport_improvement_pct": 8.083428218182057,
+    "manufacturer_utilization": {
+      "Serum Institute of India": 0.9,
+      "Bharat Biotech": 1.0,
+      "Biological E. Limited": 1.0,
+      "Indian Immunologicals": 0.2785,
+      "Zydus (Cadila)": 1.0,
+      "Panacea Biotec": 1.0,
+      "BIBCOL": 1.0
+    }
+  }
+}
